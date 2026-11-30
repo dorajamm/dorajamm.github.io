@@ -13,7 +13,7 @@ Gestione lista di  numeri
 
   typedef struct nodo Nodo;
   typedef  Nodo * PNodo;
- // typedef  Nodo *Lista; un puntatore a un nodo è una lista!
+ // typedef  Nodo *Lista; un puntatore a un nodo Ã¨ una lista!
 
 
 
@@ -26,7 +26,7 @@ PNodo crea_lista(int s) {
     srand(time(NULL));
 
     for (i=0; i<s; i++) {
-        n=1 + rand()%100;
+        n=1 + rand()%20;
 
         temp = (PNodo) malloc(sizeof(Nodo));
         temp->info = n;
@@ -57,9 +57,11 @@ main()
 
    int s;
 
-   printf("Quanti elementi vuoi inserire nella lista?:   ");
-   scanf("%d",&s);
-
+   //printf("Quanti elementi vuoi inserire nella lista?:   ");
+   //scanf("%d",&s);
+  
+   srand(time(NULL));
+   s=rand()%30+4;
    printf("\n\n Ecco una lista  di %d interi  generata casualmente: \n\n ",s);
 
    pstart=crea_lista(s);
