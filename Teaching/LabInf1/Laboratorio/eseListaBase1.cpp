@@ -13,7 +13,7 @@ Gestione lista di  numeri
 
   typedef struct nodo Nodo;
   typedef  Nodo * PNodo;
- // typedef  Nodo *Lista; un puntatore a un nodo è una lista!
+ // typedef  Nodo *Lista; un puntatore a un nodo Ã¨ una lista!
 
 void menu(void)
 {
@@ -52,7 +52,7 @@ temp->next = *l;
 *l=temp;
 }
 
-void inserisciInTesta2(PNodo *l, int el){ // versione con controllo disponibilità memoria
+void inserisciInTesta2(PNodo *l, int el){ // versione con controllo disponibilitÃ  memoria
 Nodo *temp;
 temp = (PNodo) malloc(sizeof(Nodo));
 if (temp != NULL) {
@@ -165,7 +165,7 @@ return l;
 int cancella(PNodo *l, int val) //cancellazione del valore val dalla lista
 {
    PNodo temp, q1,q2;
-   if (val == (*l)->info) { //se val è nel primo nodo
+   if (val == (*l)->info) { //se val Ã¨ nel primo nodo
       temp = *l;
       *l = (*l)->next;
       free(temp);             /* libero la memoria del nodo cancellato */
@@ -180,7 +180,7 @@ int cancella(PNodo *l, int val) //cancellazione del valore val dalla lista
         q1= q2;
         q2= q1->next;
         }
-        if (q2 !=NULL){  // sono uscito al while erchè ho trovato val
+        if (q2 !=NULL){  // sono uscito al while erchÃ¨ ho trovato val
             temp = q2;
             q1->next = q2->next;
             free(temp);             /* libero la memoria del nodo cancellato */
@@ -230,9 +230,9 @@ main()
    int scelta;
    int item;
    int s;
-
-   printf("Quanti elementi vuoi inserire nella lista?:   ");
-   scanf("%d",&s);
+   srand(time(NULL));
+   s=rand() %30 +5;
+   
 
    printf("\n\n Ecco una lista  di %d interi  generata casualmente: \n\n ",s);
 
