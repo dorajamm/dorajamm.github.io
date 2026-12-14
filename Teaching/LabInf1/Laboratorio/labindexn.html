@@ -1045,6 +1045,47 @@ schermo.
 </p></li>
 </ol>				
 </ol>
+<li>
+<font size="4"> 
+<font color="#008000"><b>Laboratorio 19</b></font></a>:
+<font color="#008000" size="4">Esercizi assegnati
+<a name="lab22"> (Codice lab19_x): </font> </a>:  
+</font>
+<br>
+<ol>
+
+
+<li>
+
+Sia data una lista di interi.
+<ol>
+<li> Si implementi una funzione in C ListaMedie, che prende in input una lista di valori interi  (data come un puntatore
+al suo primo nodo) A= a<sub>1</sub>, a<sub>2</sub>, .... ,a<sub>n </sub>e un intero positivo k. Questa deve restituire una lista
+M=m<sub>1</sub>,m<sub>2</sub>,.....,m <sub>n-k+1</sub> tale che m<sub>i</sub> = (a<sub>i</sub> + a<sub>i+1</sub> + .... + a<sub>i+k-1</sub>)/k.
+<li> La lista M contiene valori 
+float che vanno poi stampati con 2 cifre decimali. A questo scopo deve
+essere definito un tipo nodo opportuno e la corripospondente funzione StampaMedie per la stampa.
+ 
+	<li> Per il main si utilizzi lo schema del file listabase.c della settimana precedente
+<li>Si calcoli il costo computazionale della funzione definita (sarebbe auspicabile una funzione lineare!) rispetto
+alla lunghezza della lista in input. Inserire il costo computazionale come commento alla fine del file.
+</ol>
+<li>
+Sia L una lista di interi.
+<ol>
+<li> Si scriva una funzione EstraiSottolista che prende in input una lista L e due interi k1 e k2 e
+restituisce la sottosequenza di L composta dai nodi compresi tra il primo nodo, n1, contenente la
+chiave k1 ed il primo nodo, n2, contenente la chiave k2. Il nodo n2 non deve precedere n1. I nodi
+estremi sono compresi, ovvero n1 ed n2 devono far parte della sotto-lista di output. Al termine della
+funzione i nodi della sottolista estratta non faranno più parte di L. Se uno dei due nodi, n1 o n2, non
+esiste deve essere restituita la lista iniziale non modificata.
+<li> Si inserisca la funzione EstraiSottolista nel codice  ListaBase.cpp della scorsa settimana. Il main dovrà chiedere
+all'utente i due valori k1 e k2 , eseguire EstraiSottolista e poi stampare in output la sottolista estratta
+e la lista originale modificata.
+<li> Si discuta la complessità degli algoritmi utilizzati in funzione della lunghezza della lista L. (inserirlo
+allafine del file .C come commento).
+<p>
+Versione Semplificata: Non prevedere il caso in cui i nodi n1 o n2 non esistono.
 	
 <!--   --**--**--**--**--**--**--**--**--**--**--**--**--**--**--**--**--**--**--**--**
 	ESERCIZI AVANZATI
